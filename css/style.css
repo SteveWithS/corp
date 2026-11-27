@@ -1,38 +1,7 @@
 /* Egen custom CSS här */
 
-#wrapper{
-    background-color: white;
-    display: grid;
-    min-height: 100vh;
-    grid-template-columns: 32vw 1fr 32vw;
-    grid-template-rows: 5vh 1fr 1px;
-    gap: 0px;
-    margin: 0;
-    grid-template-areas: 
-    'hd hd hd'
-    'as mn se'
-    'ft ft ft';
-}
-
-#hd{
-    grid-area: hd;
-}
-
-#as{
-    grid-area: as;
-}
-
-#mn{
-    grid-area: mn;
-    background-image: url(../img/eldenmap.jpg);
-    background-size: cover;
-    position: absolute;
-}
-
-#se{
-    grid-area: se;
-}
-
-#ft{
-    grid-area: ft;
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
