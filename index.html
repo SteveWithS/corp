@@ -17,12 +17,24 @@
   <title>Corp</title>
 </head>
 <body>
+
+  
+  <div>
+    <svg
+      viewBox="0 0 1000 100"
+      xmlns="http://www.w3.org/2000/svg"
+      stroke="yellow"
+      fill="green">
+      <circle cx="50" cy="50" r="40" />
+    </svg>
+  </div>
+
   <main>
     
     <div class="position-relative d-inline-block">
       <img src="img/eldenmap.jpg" class="img-fluid rounded" alt="Elden Ring map">
 
-    <div class="btn-group position-absolute" style="top: 45%; left: 12%;">
+    <div id="rennala" class="btn-group position-absolute rennala" style="top: 45%; left: 12%;">
     <button type="button" class="btn btn-primary dropdown-toggle " data-bs-toggle="dropdown">
       Rennala
     </button>
@@ -32,7 +44,7 @@
     </div>
     </div>
 
-    <div class="btn-group position-absolute" style="top: 13%; left: 63%;">
+    <div id="niall" class="btn-group position-absolute niall" style="top: 13%; left: 63%;">
     <button type="button" class="btn btn-info dropdown-toggle" data-bs-toggle="dropdown">
       Commander Niall
     </button>
@@ -42,7 +54,7 @@
     </div>
     </div>
 
-    <div class="btn-group position-absolute" style="top: 42.7%; left: 88.7%;">
+    <div id="maliketh" class="btn-group position-absolute maliketh" style="top: 42.7%; left: 88.7%;">
     <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown">
       Maliketh
     </button>
@@ -52,7 +64,7 @@
     </div>
     </div>
 
-    <div class="btn-group position-absolute" style="top: 24.3%; left: 15%;">
+    <div id="rykard" class="btn-group position-absolute rykard" style="top: 24.3%; left: 15%;">
     <button type="button" class="btn btn-success dropdown-toggle" data-bs-toggle="dropdown">
       Rykard
     </button>
@@ -62,7 +74,7 @@
     </div>
     </div>
 
-    <div class="btn-group position-absolute" style="top: 64.5%; left: 31.5%;">
+    <div id="godrick" class="btn-group position-absolute godrick" style="top: 64.5%; left: 31.5%;">
     <button type="button" class="btn btn-warning dropdown-toggle" data-bs-toggle="dropdown">
       Godrick
     </button>
@@ -72,7 +84,7 @@
     </div>
     </div>
 
-    <div class="btn-group position-absolute" style="top: 77.8%; left: 85.5%;">
+    <div id="radahn" class="btn-group position-absolute radahn" style="top: 77.8%; left: 85.5%;">
     <button type="button" class="btn btn-danger dropdown-toggle" data-bs-toggle="dropdown">
       Radahn
     </button>
@@ -84,6 +96,48 @@
     </div>
 
   </main>
+
+
+  <section class="se">
+    <button id="boss1" type="button" ani1-pressed="false">Radahn</button>
+    <button id="boss2" type="button" ani1-pressed="false">Godrick</button>
+    <button id="boss3" type="button" ani1-pressed="false">Rennala</button>
+    <button id="boss4" type="button" ani1-pressed="false">Rykard</button>
+    <button id="boss5" type="button" ani1-pressed="false">Commander Naill</button>
+    <button id="boss6" type="button" ani1-pressed="false">Maliketh</button>
+  </section>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
+
+  <div>
+    <canvas id="myChart" style="width:100%;max-width:600px"></canvas>
+
+    <script>
+    var xValues = ["Radahn", "Godrick", "Rennala", "Rykard", "Commander Niall", "Maliketh"];
+    var yValues = [40, 15, 20, 10, 30, 25];
+    var barColors = ["#dc3545", "#ffc107","#0d6efd","#198754","#0dcaf0","#6c757d"];
+
+    new Chart("myChart", {
+      type: "bar",
+      data: {
+        labels: xValues,
+        datasets: [{
+          backgroundColor: barColors,
+          data: yValues
+        }]
+      },
+      options: {
+      legend: {display: false},
+      title: {
+        display: true,
+        text: "How many times I died to each"
+      }
+    }
+    });
+    </script>
+  </div>
   
+  <script src="js/script.js"></script>
 </body>
 </html>

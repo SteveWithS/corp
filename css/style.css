@@ -5,3 +5,53 @@ img {
   max-width: 100%;
   height: auto;
 }
+
+
+
+.se{
+  
+  color: hotpink;
+
+  position: fixed;
+  top: 10%;
+  right: 8%;
+}
+
+.radahn.active .btn {
+  animation: boss-highlight 0.8s ease-in-out 2;
+  box-shadow: red 0px 15px;
+}
+
+.godrick.active .btn {
+  animation: boss-highlight 0.8s ease-in-out 2;
+  box-shadow: yellow 0px 15px;
+}
+
+.rennala.active .btn {
+  animation: boss-highlight 0.8s ease-in-out 2;
+  box-shadow: blue 0px 15px;
+}
+
+.rykard.active .btn {
+  animation: boss-highlight 0.8s ease-in-out 2;
+  box-shadow: green 0px 15px;
+}
+
+.niall.active .btn {
+  animation: boss-highlight 0.8s ease-in-out 2;
+  box-shadow: lightblue 0px 15px;
+}
+
+.maliketh.active .btn {
+  animation: boss-highlight 0.8s ease-in-out 2;
+  box-shadow: grey 0px 15px;
+}
+
+
+
+
+@keyframes boss-highlight {
+  50% {
+    transform: scale(1.12);
+  }
+}
